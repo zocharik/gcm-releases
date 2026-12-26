@@ -1,0 +1,22 @@
+Ghost Crew Manager (GCM) - Terms of Use
+
+Copyright (c) 2026 zocharik (https://github.com/zocharik)
+
+1. GCM is free of charge. You may install and use it on any number of computers and for any number of game servers,
+   including servers you run for other people or that accept donations or payments.
+
+2. You may pass on the unmodified package from https://github.com/zocharik/gcm-releases together with these terms.
+   You may not sell GCM, publish a modified version of it, or present it as your own work.
+
+3. GCM contains third-party components. They are covered by their own licenses, not by these terms; see
+   THIRD-PARTY-NOTICES.txt and the dotnet folder. Nothing here limits the rights those licenses give you.
+
+4. GCM starts, stops and updates game servers and changes their files. Keep your own backups of anything you cannot
+   afford to lose.
+
+5. GCM IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. TO THE EXTENT PERMITTED BY LAW, THE AUTHOR
+   IS NOT LIABLE FOR ANY DAMAGE ARISING FROM THE USE OF GCM OR FROM BEING UNABLE TO USE IT, INCLUDING LOST DATA, LOST
+   SAVES AND DOWNTIME.
+
+GCM is an independent project. It is not made, endorsed or supported by Studio Wildcard, Snail Games, Valve, Overwolf
+(CurseForge) or Discord. ARK: Survival Ascended and other names belong to their owners.
