@@ -4,7 +4,7 @@
 
 GCM je bezplatná aplikácia pre Windows na správu dedicated serverov **ARK: Survival Ascended**. Servery na počítači, na ktorom beží, inštaluje, spúšťa, stráži a aktualizuje a stará sa o zálohy, módy, pluginy a nastavenia.
 
-> **Toto je beta.** Skôr než GCM zverejníš živý server, odlož si vlastnú kópiu savov a nastavení.
+> **Toto je beta.** Skôr než GCM zveríš živý server, odlož si vlastnú kópiu savov a nastavení.
 
 ## Čo treba
 
