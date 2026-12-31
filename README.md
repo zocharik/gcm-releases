@@ -1,10 +1,12 @@
+![Ghost Crew](images/ghost-crew.jpg)
+
 # Ghost Crew Manager (GCM)
 
 [Slovensky](README.sk.md)
 
 GCM is a free Windows app for running **ARK: Survival Ascended** dedicated servers. It installs, starts, watches and updates the servers of the computer it runs on, and takes care of backups, mods, plugins and settings.
 
-> **This is a beta.** Keep your own copy of your saves and settings before you let GCM manage a live server.
+> Keep your own copy of your saves and settings before you let GCM manage a live server.
 
 ## What you need
 
@@ -15,7 +17,7 @@ Nothing else has to be installed; .NET is included.
 
 ## Install
 
-1. Open [Releases](https://github.com/zocharik/gcm-releases/releases) and download **`GCM-win-Portable.zip`** from the newest one. The other files are for GCM's own updates.
+1. Open the [latest release](https://github.com/zocharik/gcm-releases/releases/latest) and download **`GCM-win-Portable.zip`**. The other files are for GCM's own updates.
 2. Extract the whole ZIP into an empty folder, for example `D:\GCM`.
 3. Start **`GCM.exe`** in that folder.
 4. Add a server with **Import existing server…** or **New server…**. GCM never adds servers on its own.
@@ -30,7 +32,7 @@ GCM is not code-signed yet, so Windows SmartScreen may show **Windows protected 
 
 GCM looks for new versions here on its own and needs no account or token. It downloads a new version and asks before installing it. You can change this in **Settings › General**.
 
-If you installed version 0.7.1-beta.91 or older, set **Settings › General › Update channel** to **Beta**. Otherwise GCM will not find any updates while only betas are out.
+To try new features earlier, set **Settings › General › Update channel** to **Beta**. Betas are less tested.
 
 ## Report a problem
 

@@ -1,10 +1,12 @@
+![Ghost Crew](images/ghost-crew.jpg)
+
 # Ghost Crew Manager (GCM)
 
 [English](README.md)
 
 GCM je bezplatná aplikácia pre Windows na správu dedicated serverov **ARK: Survival Ascended**. Servery na počítači, na ktorom beží, inštaluje, spúšťa, stráži a aktualizuje a stará sa o zálohy, módy, pluginy a nastavenia.
 
-> **Toto je beta.** Skôr než GCM zveríš živý server, odlož si vlastnú kópiu savov a nastavení.
+> Skôr než GCM zveríš živý server, odlož si vlastnú kópiu savov a nastavení.
 
 ## Čo treba
 
@@ -15,7 +17,7 @@ Nič ďalšie sa neinštaluje, .NET je súčasťou.
 
 ## Inštalácia
 
-1. Otvor [Releases](https://github.com/zocharik/gcm-releases/releases) a z najnovšieho vydania stiahni **`GCM-win-Portable.zip`**. Ostatné súbory slúžia na aktualizácie samotného GCM.
+1. Otvor [najnovšie vydanie](https://github.com/zocharik/gcm-releases/releases/latest) a stiahni **`GCM-win-Portable.zip`**. Ostatné súbory slúžia na aktualizácie samotného GCM.
 2. Celý ZIP rozbaľ do prázdneho priečinka, napríklad `D:\GCM`.
 3. V tom priečinku spusti **`GCM.exe`**.
 4. Pridaj server cez **Import existing server…** alebo **New server…**. GCM sám od seba žiadny server nepridá. Slovenčina sa zapína v **Settings › General**.
@@ -30,7 +32,7 @@ GCM zatiaľ nie je digitálne podpísaný, preto môže Windows SmartScreen uká
 
 GCM si nové verzie hľadá na tejto stránke sám a nepotrebuje účet ani token. Novú verziu stiahne a pred inštaláciou sa opýta. Zmeniť sa to dá v **Nastavenia › Všeobecné**.
 
-Ak máš nainštalovanú verziu 0.7.1-beta.91 alebo staršiu, nastav **Nastavenia › Všeobecné › Kanál aktualizácií** na **Beta**. Inak GCM nenájde žiadnu aktualizáciu, kým vychádzajú len bety.
+Ak chceš novinky skôr, nastav **Nastavenia › Všeobecné › Kanál aktualizácií** na **Beta**. Bety sú menej otestované.
 
 ## Nahlásenie chyby
 
